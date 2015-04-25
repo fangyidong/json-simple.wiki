@@ -1,5 +1,5 @@
 ### Features
- * Full compliance with [http://www.ietf.org/rfc/rfc4627.txt JSON specification] (RFC4627) and reliable (see [ComplianceTesting compliance testing])
+ * Full compliance with [JSON specification](http://www.ietf.org/rfc/rfc4627.txt) (RFC4627) and reliable (see [[compliance testing|ComplianceTesting]])
 
  * Provides multiple functionalities such as encode, decode/parse and escape JSON text while keeping the library lightweight
 
